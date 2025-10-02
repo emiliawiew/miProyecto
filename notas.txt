@@ -1,1 +1,3 @@
 Notas iniciales del proyecto
+Idea 1: Agregar función de login
+Idea 2: Crear interfaz moderna
