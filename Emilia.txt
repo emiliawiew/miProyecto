@@ -1,0 +1,22 @@
+mkdir gitEmilia
+cd gitEmilia
+git init
+echo "Inicio de notas del proyecto." > notas.txt
+git add notas.txt
+git commit -m "Primer commit: notas iniciales del proyecto"
+git branch rama-ideas
+git checkout rama-ideas
+echo "Idea 1: Crear login seguro con validación." >> notas.txt
+echo "Idea 2: Hacer el sitio responsive para móviles." >> notas.txt
+git add notas.txt
+git commit -m "Ideas de desarrollo agregadas"
+git checkout main
+echo "Notas del equipo: Reunión los lunes a las 10:00 AM." >> notas.txt
+git add notas.txt
+git commit -m "Notas del equipo agregadas"
+git merge rama-ideas
+cat notas.txt
+git branch -d rama-ideas
+git remote add origin https://github.com/emiliawiew/miProyecto.git
+git branch -M main
+git push -u origin main
