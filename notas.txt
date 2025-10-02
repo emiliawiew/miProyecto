@@ -1,2 +1,1 @@
-Inicio de notas del proyecto.
-Idea 2: Hacer el sitio responsive para móviles.
+Notas iniciales del proyecto
